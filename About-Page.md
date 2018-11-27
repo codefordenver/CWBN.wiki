@@ -1,6 +1,6 @@
 ## About Us
 
-The Community Wealth Building Network (CWBN) promotes an inclusive, broad-based ownership as the foundation of a strong, thriving, resilient local economy.  Our vision is a people-owned, inclusive, and sustainable metro Denver economy that catalyzes prosperous and resilient communities free from racism and injustice.
+The Community Wealth Building Network (CWBN) promotes an inclusive, broad-based ownership as the foundation of a strong, thriving, resilient local economy.  Our vision is a people-owned, inclusive, and sustainable metro Denver economy that catalyzes prosperous and resilient communities free from racism and injustice
 Our work is driven by our commitments to:
 Economic Justice-- where access to opportunity is guaranteed by policies and institutions that allow for everyone to attain economic security and have the opportunity to contribute with dignity to their own well-being and the common good.
 Inclusivity-- bringing the voices, talents, contributions, leadership, and inspiration of everyone, including those traditionally excluded, to build economic justice.
